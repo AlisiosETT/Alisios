@@ -98,10 +98,17 @@ footer{background:#0b2545;color:#fff;text-align:center;padding:30px}
 
 <section id="contacto"><div class="container"><div class="section-title"><h2>Contacto</h2></div>
 <div class="contact-wrapper">
-<form action="mailto:escribelosencillo@gmail.com" method="post" enctype="text/plain">
-<input type="text" placeholder="Nombre">
-<input type="email" placeholder="Correo">
-<textarea placeholder="Mensaje"></textarea>
+<form action="https://formsubmit.co/escribelosencillo@gmail.com" method="POST">
+
+    <input type="hidden" name="_captcha" value="false">
+
+    <input type="hidden" name="_subject" value="Nuevo mensaje desde ALISIOS ETT">
+
+    <input type="hidden" name="_next" value="https://alisiosett.github.io/Alisios/gracias.html"><input type="text" name="nombre" placeholder="Nombre" required>
+
+<input type="email" name="email" placeholder="Correo electrónico" required>
+
+<textarea name="mensaje" placeholder="Mensaje"></textarea>
 <button type="submit">Enviar Solicitud</button>
 </form></div></div></section>
 
